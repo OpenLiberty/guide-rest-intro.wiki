@@ -1,1 +1,1 @@
- Welcome to  OpenLiberty/guide-rest-intro 
+Welcome to the guide-rest-intro wiki!
